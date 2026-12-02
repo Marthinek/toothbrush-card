@@ -107,6 +107,7 @@ Wondering what a specific icon or colour means? The [icon & colour reference](do
 | Language | Code | Comment |
 |----------|------|---------|
 | English     | en | |
+| Čeština     | cs | |
 | Dansk       | da | |
 | Deutsch     | de | |
 | Español     | es | |
